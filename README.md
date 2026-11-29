@@ -25,7 +25,7 @@
 
 <br/>
 
-<img src="https://i.imgur.com/37FMStL.png" alt="BS-Obfuscator Studio — Main Protection Pipeline" width="100%" />
+<img src="https://i.imgur.com/37FMStL.png" alt="BS-Obfuscator Studio - Main Protection Pipeline" width="100%" />
 
 </div>
 
@@ -37,10 +37,10 @@ Most off-the-shelf .NET obfuscators fail in one of two ways: either automated to
 
 **BS-Obfuscator Studio** by **BADSECTOR** (`badsector.cc`) is engineered from the ground up to deliver maximum resistance against static and dynamic analysis while keeping commercial builds clean and stable:
 
-- **Uncompromising Anti-Reverse-Engineering** — Combines IL-level Control Flow Flattening (safe inside `try/catch` blocks), Mixed Boolean-Arithmetic (MBA), `ldftn`/`calli` unmanaged-style pointers, Dynamic Delegate Proxies, and runtime SHA-256 Anti-Tamper sealing.
-- **AV-Clean Commercial Output** — The dedicated **AV Low-Entropy &amp; CheckSum** engine drops resource entropy to `~3.95` and stamps valid PE CheckSums, designed specifically for clean commercial software distribution.
-- **Zero-Breakage WinForms / Guna.UI2 / WPF Compatibility** — Form-safe renaming, an interactive **Exclusions &amp; Assembly Type Inspector**, and battle-tested official Cloud Presets keep UI designers, serialization models, and reflection intact.
-- **Unified Studio Workflow** — No fragile CLI flags or manual XML configs. Drag and drop your `.exe` or `.dll`, select a preset, optionally inject custom startup C# code or bundle dependencies, and protect in milliseconds with automatic local Vault archiving.
+- **Uncompromising Anti-Reverse-Engineering** - Combines IL-level Control Flow Flattening (safe inside `try/catch` blocks), Mixed Boolean-Arithmetic (MBA), `ldftn`/`calli` unmanaged-style pointers, Dynamic Delegate Proxies, and runtime SHA-256 Anti-Tamper sealing.
+- **AV-Clean Commercial Output** - The dedicated **AV Low-Entropy &amp; CheckSum** engine drops resource entropy to `~3.95` and stamps valid PE CheckSums, designed specifically for clean commercial software distribution.
+- **Zero-Breakage WinForms / Guna.UI2 / WPF Compatibility** - Form-safe renaming, an interactive **Exclusions &amp; Assembly Type Inspector**, and battle-tested official Cloud Presets keep UI designers, serialization models, and reflection intact.
+- **Unified Studio Workflow** - No fragile CLI flags or manual XML configs. Drag and drop your `.exe` or `.dll`, select a preset, optionally inject custom startup C# code or bundle dependencies, and protect in milliseconds with automatic local Vault archiving.
 
 ---
 
@@ -55,7 +55,7 @@ Every layer in BS-Obfuscator Studio can be toggled individually or applied via o
 | **Classes &amp; Namespaces** | Aggressively renames types and namespaces while preserving WinForms / Form compatibility. |
 | **Methods &amp; Overloads** | Overloads and renames methods using configurable custom charsets. |
 | **Fields, Props &amp; Events** | Strips readable identifiers across fields, properties, and event handlers. |
-| **Polymorphic Strings (3-Gate)** | Encrypts string literals inside a **3-Gate ARX stream vault** — zero plaintext strings remain in IL or memory dumps. |
+| **Polymorphic Strings (3-Gate)** | Encrypts string literals inside a **3-Gate ARX stream vault** - zero plaintext strings remain in IL or memory dumps. |
 | **Encrypt Resources (`.pak`)** | Compresses and encrypts embedded manifest resources to block asset extraction. |
 | **Strip Debug / PDB Info** | Permanently removes debug symbols, parameter names, local variable names, and sequence points. |
 
@@ -85,7 +85,7 @@ Every layer in BS-Obfuscator Studio can be toggled individually or applied via o
 
 | Module | Description |
 | :--- | :--- |
-| **Anti-Tamper (SHA-256 Seal)** | Verifies binary SHA-256 integrity inside `<Module>..cctor` — any byte patch or hex edit terminates execution. |
+| **Anti-Tamper (SHA-256 Seal)** | Verifies binary SHA-256 integrity inside `<Module>..cctor` - any byte patch or hex edit terminates execution. |
 | **Anti-Debugger + Watchdog** | Continuously detects and blocks native/managed debuggers and reverse-engineering tools. |
 | **Anti-Dump (Erase PE)** | Wipes the PE section table in RAM after load to neutralize `MegaDumper` and memory dumpers. |
 | **Pack .NET DLLs** | Embeds and encrypts external `.dll` dependencies into a single standalone `.exe`. |
@@ -110,13 +110,13 @@ Distribute your software as **one self-contained, encrypted executable**. Automa
 
 ### Custom C# Startup Code Injector Studio
 
-Write, format, syntax-check, and compile your own custom C# payload directly into `<Module>..cctor` **before obfuscation runs** — meaning your injected startup logic is automatically protected by the full 24-layer pipeline alongside your main application.
+Write, format, syntax-check, and compile your own custom C# payload directly into `<Module>..cctor` **before obfuscation runs** - meaning your injected startup logic is automatically protected by the full 24-layer pipeline alongside your main application.
 
 Includes **1-click ready-to-use templates**:
-- **Single-Instance Mutex** — Prevent multiple simultaneous instances of your application.
-- **Anti-VM / Sandbox Guard** — Detect and block execution inside virtualized analysis environments.
-- **Trial Expiration Lock** — Enforce time-limited demo/trial builds without modifying your original source code.
-- **MsgBox Gates &amp; Notices** — `Startup Notice`, `Timed Delay (5s)`, `Loop / Interval`, and `Confirm / EULA Gate`.
+- **Single-Instance Mutex** - Prevent multiple simultaneous instances of your application.
+- **Anti-VM / Sandbox Guard** - Detect and block execution inside virtualized analysis environments.
+- **Trial Expiration Lock** - Enforce time-limited demo/trial builds without modifying your original source code.
+- **MsgBox Gates &amp; Notices** - `Startup Notice`, `Timed Delay (5s)`, `Loop / Interval`, and `Confirm / EULA Gate`.
 
 <div align="center">
   <img src="https://i.imgur.com/iB8Q7Bk.png" alt="Custom C# Startup Code Injector Studio" width="90%" />
@@ -149,9 +149,9 @@ Inspect every stage of the protection pipeline in real time through the built-in
 ### Shared Cloud Presets &amp; Community Configurations
 
 Deploy proven protection profiles in one click or publish your own verified setups to the **Badsector Cloud**:
-- **WinForms + Guna.UI2 Standalone Packer** — Tuned for desktop loaders and clients with automatic adjacent `.NET` DLL packing into a single `.exe`.
-- **AV-Clean Zero False-Positive Studio** — CleanCompiler naming, low-entropy resource encoding (`~3.95`), and valid PE CheckSum for clean commercial distribution.
-- **Badsector Maximum Commercial v2** — Full 24-layer protection featuring 3-Gate ARX strings, Dynamic Delegate Proxy, EH-safe Control Flow Flattening, and SHA-256 Anti-Tamper.
+- **WinForms + Guna.UI2 Standalone Packer** - Tuned for desktop loaders and clients with automatic adjacent `.NET` DLL packing into a single `.exe`.
+- **AV-Clean Zero False-Positive Studio** - CleanCompiler naming, low-entropy resource encoding (`~3.95`), and valid PE CheckSum for clean commercial distribution.
+- **Badsector Maximum Commercial v2** - Full 24-layer protection featuring 3-Gate ARX strings, Dynamic Delegate Proxy, EH-safe Control Flow Flattening, and SHA-256 Anti-Tamper.
 
 <div align="center">
   <img src="https://i.imgur.com/iy0oHZe.png" alt="Shared Cloud Presets and Community Configurations" width="90%" />
@@ -181,11 +181,11 @@ Track your personal Studio metrics alongside live global network telemetry, mana
 
 ## Quick Start
 
-1. **Authenticate** — Launch **BS-Obfuscator Studio** and sign in with your active **badsector.cc** license.
-2. **Load Target** — Drag and drop your `.exe` or `.dll` into the Studio, or select it via **Browse...**.
-3. **Select a Preset** — Choose a built-in protection preset (e.g., `Maximum (Commercial)`) or apply a verified profile from **Cloud &amp; Presets**.
-4. **Configure Modules (Optional)** — Exclude specific types via the **Type Inspector**, bundle dependencies in the **Single-EXE DLL Packer**, or add pre-obfuscation startup hooks in the **C# Startup Code Injector**.
-5. **Protect Assembly** — Click **PROTECT ASSEMBLY**. Your protected binary is built in milliseconds and archived automatically in your **Vault** along with its `_mapping.txt`.
+1. **Authenticate** - Launch **BS-Obfuscator Studio** and sign in with your active **badsector.cc** license.
+2. **Load Target** - Drag and drop your `.exe` or `.dll` into the Studio, or select it via **Browse...**.
+3. **Select a Preset** - Choose a built-in protection preset (e.g., `Maximum (Commercial)`) or apply a verified profile from **Cloud &amp; Presets**.
+4. **Configure Modules (Optional)** - Exclude specific types via the **Type Inspector**, bundle dependencies in the **Single-EXE DLL Packer**, or add pre-obfuscation startup hooks in the **C# Startup Code Injector**.
+5. **Protect Assembly** - Click **PROTECT ASSEMBLY**. Your protected binary is built in milliseconds and archived automatically in your **Vault** along with its `_mapping.txt`.
 
 ---
 
